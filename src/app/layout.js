@@ -7,7 +7,7 @@ function RootLayout({ children }) {
     <html lang="en">
       <body>
         {children}
-        <footer>Copyright Buk</footer>
+        <footer>Copyright Buk for test</footer>
       </body>
     </html>
   );
